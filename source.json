@@ -1,0 +1,13 @@
+{
+  "sourceId": "uk-itl1-regions",
+  "url": "https://geoportal.statistics.gov.uk/",
+  "otherUrls": [
+    "https://www.ons.gov.uk/methodology/geography/geographicalproducts/namescodesandlookups"
+  ],
+  "licence": "OGL-v3.0",
+  "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "date": "2026-12-11",
+  "rows": 12,
+  "checked": "2026-12-11",
+  "checkedNote": "ITL1 codes and names checked against Wikipedia (secondary). GSS codes and the ONS Geoportal not verified."
+}
